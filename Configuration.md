@@ -1,0 +1,30 @@
+The mod can be configured using Cloth Config's generated config screen or by manually editing the config file located at "config/apocalypse.json", below is a list of configuration options and their descriptions.
+
+***
+### Horde Options
+* `enabled` - Enables the horde spawner
+* `cooldownMin` - Minimal amount of seconds between hordes
+* `cooldownMax` - Maximal amount of seconds between hordes
+* `distanceMin` - Minimal distance between the player and the horde spawn location
+* `distanceMax` - Maximal distance between the player and the horde spawn location
+* `ZombieAmountMin` - Minimal amount of zombies that can spawn
+* `ZombieAmountMax` - Maximal amount of zombies that can spawn
+* `PersistentZombies` - Make spawned zombies persistent
+### Zombie Options
+* `attackSpeed` - Zombie movement speed during an attack
+* `enablePounce` - Enable pounce attack goal
+* `pounceVelocity` - Velocity multiplier for pounce attack
+* `pouncePriority` - Priority for the pounce goal*
+* `revengeEnabled` - Enable revenge goal
+* `groupRevengeEnabled` - Enable revenge as a group*
+* `revengePriority` - Revenge goal priority
+* `targets` - A list of entities, formatted as CSV lines, containing: the entity's id, priority, visibility check boolean, navigation check boolean*
+
+
+
+*\* Goals with **lower** priority values are prioritized (selected more often), the default `pouncePriority` value is 14*  
+*\* Works like zombie piglin / pigman target selection*  
+*\* For example: `"minecraft:player,2,false,false", "minecraft:iron_golem,3,true,false"` will make the zombies prioritize players and require line of sight to target iron golems*  
+
+***
+Changes made in-game will only be applied to `ZombieEntity` instances created after (newly spawned zombies, zombies loaded from world files etc.)
