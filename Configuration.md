@@ -19,12 +19,18 @@ The mod can be configured using Cloth Config's generated config screen or by man
 * `groupRevengeEnabled` - Enable revenge as a group*
 * `revengePriority` - Revenge goal priority
 * `targets` - A list of entities, formatted as CSV lines, containing: the entity's id, priority, visibility check boolean, navigation check boolean*
+* `enableDigging` - Enable zombies breaking blocks
+* `instantDoorBreak` - Make zombies break doors, with a hardness value less than 5, instantly
+* `diggingProgressTick` - Digging progress per tick*
+* `maximumTargetHardness` - The maximum hardness of a block which zombies can start breaking
+
 
 
 
 *\* Goals with **lower** priority values are prioritized (selected more often), the default `pouncePriority` value is 14*  
 *\* Works like zombie piglin / pigman target selection*  
 *\* For example: `"minecraft:player,2,false,false", "minecraft:iron_golem,3,true,false"` will make the zombies prioritize players and require line of sight to target iron golems*  
+*\* The increment amount for block breaking progress, (with a target of double the block's 'hardness' value)*  
 
 ***
-Changes made in-game will only be applied to `ZombieEntity` instances created after (newly spawned zombies, zombies loaded from world files etc.)
+Changes made in-game will only be applied to `ZombieEntity` instances created after the config was changed (newly spawned zombies, zombies loaded from world files etc.). Editing the config file manually will require the game to be restarted for them to take effect.
