@@ -1,0 +1,1 @@
+[Configuration](https://github.com/n643064/Apocalypse/wiki/Configuration)
