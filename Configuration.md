@@ -18,7 +18,7 @@ The mod can be configured using Cloth Config's generated config screen or by man
 * `revengeEnabled` - Enable revenge goal
 * `groupRevengeEnabled` - Enable revenge as a group*
 * `revengePriority` - Revenge goal priority
-* `targets` - A list of entities, formatted as CSV lines, containing: the entity's id, priority, visibility check boolean, navigation check boolean*
+* `targets` - A list of entities, formatted as CSV lines, containing: the entity's id, priority, visibility check boolean, and navigation check boolean*
 * `enableDigging` - Enable zombies breaking blocks
 * `instantDoorBreak` - Make zombies break doors, with a hardness value less than 5, instantly
 * `diggingProgressTick` - Digging progress per tick*
