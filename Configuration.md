@@ -26,6 +26,8 @@ The mod can be configured using Cloth Config's generated config screen or by man
 * `dropBrokenBlocks` - Drop blocks broken by zombies
 * `blockBreakPriority` - Priority for the block breaking goal
 * `instantDoorBreak` - Make zombies break doors, with a hardness value smaller or equal to `instantDoorBreakHardness`, instantly
+* `climbEachOther` - Makes zombies climb on top of each other
+* `climbingVelocity` - The vertical speed at which zombies can climb
 * `instantDoorBreakHardness` - The maximal hardness value a door can have to be instantly breakable
 * `diggingProgressTick` - Digging progress per tick*
 * `maximumTargetHardness` - The maximum hardness of a block which zombies can start breaking
