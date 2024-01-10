@@ -36,9 +36,9 @@ The mod can be configured using Cloth Config's generated config screen or by man
 
 
 *\* Goals with **lower** priority values are prioritized (selected more often), the default `pouncePriority` value is 14*  
-*\* Works like zombie piglin / pigman target selection**  
-*\* For example: `"minecraft:player,2,false,false", "minecraft:iron_golem,3,true,false"` will make the zombies prioritize players and require line of sight to target iron golems***  
-*\* The increment amount for block breaking progress. The blocks are broken when progress reaches 2x block hardness****  
+*\*\* Works like zombie piglin / pigman target selection*  
+*\*\*\* For example: `"minecraft:player,2,false,false", "minecraft:iron_golem,3,true,false"` will make the zombies prioritize players and require line of sight to target iron golems*  
+*\*\*\*\* The increment amount for block breaking progress. The blocks are broken when progress reaches 2x block hardness*
 
 ***
 Goal related changes made in-game will only be applied to `ZombieEntity` instances created after the config was changed (newly spawned zombies, zombies loaded from world files etc.). Editing the config file manually will require the game to be restarted for them to take effect.
