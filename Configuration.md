@@ -19,9 +19,9 @@ The mod can be configured using Cloth Config's generated config screen or by man
 * `pounceVelocity` - Velocity multiplier for pounce attack
 * `pouncePriority` - Priority for the pounce goal*
 * `revengeEnabled` - Enable revenge goal
-* `groupRevengeEnabled` - Enable revenge as a group*
+* `groupRevengeEnabled` - Enable revenge as a group**
 * `revengePriority` - Revenge goal priority
-* `targets` - A list of entities, formatted as CSV lines, containing: the entity's id, priority, visibility check boolean, and navigation check boolean*
+* `targets` - A list of entities, formatted as CSV lines, containing: the entity's id, priority, visibility check boolean, and navigation check boolean***
 * `enableDigging` - Enable zombies breaking blocks
 * `dropBrokenBlocks` - Drop blocks broken by zombies
 * `blockBreakPriority` - Priority for the block breaking goal
@@ -29,16 +29,16 @@ The mod can be configured using Cloth Config's generated config screen or by man
 * `climbEachOther` - Makes zombies climb on top of each other
 * `climbingVelocity` - The vertical speed at which zombies can climb
 * `instantDoorBreakHardness` - The maximal hardness value a door can have to be instantly breakable
-* `diggingProgressTick` - Digging progress per tick*
+* `diggingProgressTick` - Digging progress per tick****
 * `maximumTargetHardness` - The maximum hardness of a block which zombies can start breaking
 
 
 
 
 *\* Goals with **lower** priority values are prioritized (selected more often), the default `pouncePriority` value is 14*  
-*\* Works like zombie piglin / pigman target selection*  
-*\* For example: `"minecraft:player,2,false,false", "minecraft:iron_golem,3,true,false"` will make the zombies prioritize players and require line of sight to target iron golems*  
-*\* The increment amount for block breaking progress. The blocks are broken when progress reaches 2x block hardness*  
+*\* Works like zombie piglin / pigman target selection**  
+*\* For example: `"minecraft:player,2,false,false", "minecraft:iron_golem,3,true,false"` will make the zombies prioritize players and require line of sight to target iron golems***  
+*\* The increment amount for block breaking progress. The blocks are broken when progress reaches 2x block hardness****  
 
 ***
 Goal related changes made in-game will only be applied to `ZombieEntity` instances created after the config was changed (newly spawned zombies, zombies loaded from world files etc.). Editing the config file manually will require the game to be restarted for them to take effect.
