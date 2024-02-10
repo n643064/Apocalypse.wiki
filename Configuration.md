@@ -41,4 +41,4 @@ The mod can be configured using Cloth Config's generated config screen or by man
 *\*\*\*\* The increment amount for block breaking progress. The blocks are broken when progress reaches 2x block hardness*
 
 ***
-Goal related changes made in-game will only be applied to `ZombieEntity` instances created after the config was changed (newly spawned zombies, zombies loaded from world files etc.). Editing the config file manually will require the game to be restarted for them to take effect.
+Goal related changes made in-game will only be applied to `ZombieEntity` instances created after the config was changed (newly spawned zombies, zombies loaded from world files etc.), editing the config file manually will require the game to be restarted for them to take effect.
