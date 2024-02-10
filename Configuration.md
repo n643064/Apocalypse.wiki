@@ -31,6 +31,7 @@ The mod can be configured using Cloth Config's generated config screen or by man
 * `instantDoorBreakHardness` - The maximal hardness value a door can have to be instantly breakable
 * `diggingProgressTick` - Digging progress per tick****
 * `maximumTargetHardness` - The maximum hardness of a block which zombies can start breaking
+* `modifyPiglins` - Determines whether Zombified Piglins should be modified and affected by the revenge goal
 
 
 
